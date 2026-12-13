@@ -23,7 +23,7 @@ gc() {
         echo "Not enough arguments: at least a message should be provided"
         return 1
     fi
-    git commit -m "$message" "$rest"
+    git commit -m "$message" "${rest[@]}"
 }
 
 alias gca='git commit --amend'
