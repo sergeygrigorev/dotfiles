@@ -18,6 +18,10 @@ vmap <leader>c <Action>($Copy)<Esc>
 nmap <leader>v l<Action>($Paste)
 vmap <leader>v <Action>($Paste)
 
+vmap <M-c> <Action>($Copy)<Esc>
+nmap <M-v> l<Action>($Paste)
+vmap <M-v> <Action>($Paste)
+
 nmap <leader>st <Action>(FileStructurePopup)
 nmap <leader>rf <Action>(RecentFiles)
 

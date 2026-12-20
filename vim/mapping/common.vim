@@ -18,7 +18,11 @@ noremap <PageDown> <C-d>zz
 inoremap <PageUp> <Esc><C-u>zzi
 inoremap <PageDown> <Esc><C-d>zzi
 
-vnoremap * "ky/<C-r>k
+vnoremap < <gv
+vnoremap > >gv
+
+vnoremap * "ky/<C-r>k<Cr>
+vnoremap # "ky?<C-r>k<Cr>
 
 vnoremap <expr> <leader>p '"_d"' . v:register . 'P'
 vnoremap <leader>d \"_d
