@@ -30,6 +30,11 @@ gpssu() {
     git push --set-upstream origin "$(git branch --show-current)" "$@"
 }
 
+gsq() {
+    git reset --soft "$1"
+    gc "$2"
+}
+
 alias gca='git commit --amend'
 alias gcane='git commit --amend --no-edit'
 alias gs='git status'
